@@ -394,3 +394,4 @@ struct GameInfo: Identifiable {
     ]
 }
 
+

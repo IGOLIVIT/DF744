@@ -196,3 +196,4 @@ The Settings screen includes a "Reset all progress" option that:
 
 Built with SwiftUI for iOS • Neon design • Three mini-games • Badge system • Full statistics
 
+
